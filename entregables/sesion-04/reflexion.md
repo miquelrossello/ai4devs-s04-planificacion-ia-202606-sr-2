@@ -1,0 +1,3 @@
+- Este sistema creo que es muy fácil de aplicar en entornos monolíticos, pero no lo veo tan fácil en entornos con microservicios.
+    - PRD por servicio o PRD por feature aunque sea transversal?
+- 
